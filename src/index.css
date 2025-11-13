@@ -1,0 +1,84 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* === Colors from :root === */
+.text-background { color: hsl(210, 40%, 98%); }
+.text-foreground { color: hsl(213, 31%, 14%); }
+.text-card { color: hsl(213, 31%, 14%); }
+.text-card-foreground { color: hsl(213, 31%, 14%); }
+.text-primary { color: hsl(210, 100%, 50%); }
+.text-primary-foreground { color: hsl(0, 0%, 100%); }
+.text-secondary { color: hsl(174, 65%, 50%); }
+.text-secondary-foreground { color: hsl(0, 0%, 100%); }
+.text-muted { color: hsl(213, 20%, 50%); }
+.text-accent { color: hsl(200, 80%, 55%); }
+.text-accent-foreground { color: hsl(0, 0%, 100%); }
+.text-success { color: hsl(142, 76%, 42%); }
+.text-success-foreground { color: hsl(0, 0%, 100%); }
+.text-destructive { color: hsl(0, 84%, 60%); }
+.text-destructive-foreground { color: hsl(0, 0%, 100%); }
+.text-border { color: hsl(214, 32%, 91%); }
+
+/* === Background colors === */
+.bg-background { background-color: hsl(210, 40%, 98%); }
+.bg-foreground { background-color: hsl(213, 31%, 14%); }
+.bg-card { background-color: hsl(0, 0%, 100%); }
+.bg-card-foreground { background-color: hsl(213, 31%, 14%); }
+.bg-primary { background-color: hsl(210, 100%, 50%); }
+.bg-primary-foreground { background-color: hsl(0, 0%, 100%); }
+.bg-secondary { background-color: hsl(174, 65%, 50%); }
+.bg-secondary-foreground { background-color: hsl(0, 0%, 100%); }
+.bg-muted { background-color: hsl(210, 40%, 96%); }
+.bg-accent { background-color: hsl(200, 80%, 55%); }
+.bg-accent-foreground { background-color: hsl(0, 0%, 100%); }
+.bg-success { background-color: hsl(142, 76%, 42%); }
+.bg-success-foreground { background-color: hsl(0, 0%, 100%); }
+.bg-destructive { background-color: hsl(0, 84%, 60%); }
+.bg-destructive-foreground { background-color: hsl(0, 0%, 100%); }
+.bg-border { background-color: hsl(214, 32%, 91%); }
+
+/* === Gradients === */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, hsl(210, 100%, 50%) 0%, hsl(210, 100%, 60%) 100%);
+}
+.bg-gradient-secondary {
+  background: linear-gradient(135deg, hsl(174, 65%, 50%) 0%, hsl(174, 65%, 60%) 100%);
+}
+.bg-gradient-hero {
+  background: linear-gradient(135deg, hsl(210, 100%, 50%) 0%, hsl(174, 65%, 50%) 100%);
+}
+.bg-gradient-accent {
+  background: linear-gradient(135deg, hsl(200, 80%, 55%) 0%, hsl(210, 100%, 55%) 100%);
+}
+.bg-gradient-card {
+  background: linear-gradient(to bottom, hsl(0, 0%, 100%), hsl(210, 40%, 98%));
+}
+
+/* === Shadows / Glow === */
+.shadow-soft { box-shadow: 0 2px 8px -2px hsla(210, 100%, 50%, 0.1); }
+.shadow-medium { box-shadow: 0 4px 16px -4px hsla(210, 100%, 50%, 0.15); }
+.shadow-strong { box-shadow: 0 8px 32px -8px hsla(210, 100%, 50%, 0.2); }
+.shadow-glow { box-shadow: 0 0 40px hsla(210, 100%, 60%, 0.3); }
+.shadow-glow-secondary { box-shadow: 0 0 40px hsla(174, 65%, 55%, 0.3); }
+
+/* === Text Gradients === */
+.text-gradient-primary {
+  background: linear-gradient(135deg, hsl(210, 100%, 50%), hsl(210, 100%, 60%));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.text-gradient-secondary {
+  background: linear-gradient(135deg, hsl(174, 65%, 50%), hsl(174, 65%, 60%));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.text-gradient-accent {
+  background: linear-gradient(135deg, hsl(200, 80%, 55%), hsl(210, 100%, 55%));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* === Utility Classes === */
+.glow-primary { box-shadow: 0 0 30px hsla(210, 100%, 60%, 0.3); }
+.glow-secondary { box-shadow: 0 0 30px hsla(174, 65%, 55%, 0.3); }
+.transition-smooth { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
