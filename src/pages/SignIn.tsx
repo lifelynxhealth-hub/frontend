@@ -27,8 +27,8 @@ const Login = () => {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center p-4 bg-gradient-to-br from-background via-muted/20 to-background">
-      <Card className="w-full max-w-md p-8 shadow-strong animate-scale-in">
+    <div className="min-h-screen flex items-center justify-center p-4 bg-gradient-to-br from-background via-muted/20 to-background ">
+      <Card className="w-full max-w-md p-8 shadow-strong animate-scale-in  border-cyan-50 shadow-xs">
         <div className="text-center mb-8">
           <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-gradient-primary mb-4">
             <Brain className="w-8 h-8 text-primary-foreground" />
@@ -96,7 +96,7 @@ const Login = () => {
           </Link>
         </div>
 
-        <div className="mt-6 pt-6 border-t border-border text-center">
+        <div className="mt-6 pt-6 border-t  border-cyan-50  text-center">
           <Link to="/" className="text-sm text-muted-foreground hover:text-foreground">
             ← Back to home
           </Link>

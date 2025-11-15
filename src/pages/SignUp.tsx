@@ -44,7 +44,7 @@ const SignUp = () => {
   return (
     <div className="min-h-screen flex items-center justify-center p-4  from-background via-muted/20 to-background border-white shadow-lg">
   
-  <Card className="w-full max-w-md p-8 shadow-strong animate-scale-in border border-border bg-card">
+  <Card className="w-full max-w-md p-8 shadow-strong animate-scale-in  border-cyan-50 shadow-xs">
        <div className="text-center mb-8">
           <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-gradient-primary mb-4">
             <Brain className="w-8 h-8 text-primary-foreground" />

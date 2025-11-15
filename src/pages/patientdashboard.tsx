@@ -27,7 +27,7 @@ const PatientDashboard = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-background via-muted/20 to-background">
       {/* Header */}
-      <div className="border-b border-border bg-background/80 backdrop-blur-lg">
+      <div className="border-b border-cyan-50 shadow-xs backdrop-blur-lg">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
@@ -60,7 +60,7 @@ const PatientDashboard = () => {
         {/* Quick Actions */}
         <div className="grid md:grid-cols-3 gap-4 mb-8">
           <Link to="/chat" className="block">
-            <Card className="p-6 hover:shadow-medium transition-all duration-300 hover:-translate-y-1 cursor-pointer animate-fade-up">
+            <Card className="p-6 hover:shadow-medium transition-all duration-300 hover:-translate-y-1 cursor-pointer animate-fade-up  border-cyan-50 shadow-lg">
               <div className="flex items-center gap-4">
                 <div className="w-12 h-12 rounded-full bg-gradient-primary flex items-center justify-center">
                   <MessageSquare className="w-6 h-6 text-primary-foreground" />
@@ -74,7 +74,7 @@ const PatientDashboard = () => {
           </Link>
 
           <Link to="/book-appointment" className="block">
-            <Card className="p-6 hover:shadow-medium transition-all duration-300 hover:-translate-y-1 cursor-pointer animate-fade-up" style={{ animationDelay: "0.1s" }}>
+            <Card className="p-6 hover:shadow-medium transition-all duration-300 hover:-translate-y-1 cursor-pointer animate-fade-up  border-cyan-50 shadow-lg" style={{ animationDelay: "0.1s" }}>
               <div className="flex items-center gap-4">
                 <div className="w-12 h-12 rounded-full bg-gradient-secondary flex items-center justify-center">
                   <Calendar className="w-6 h-6 text-secondary-foreground" />
@@ -88,7 +88,7 @@ const PatientDashboard = () => {
           </Link>
 
           <Link to="/health-records" className="block">
-            <Card className="p-6 hover:shadow-medium transition-all duration-300 hover:-translate-y-1 cursor-pointer animate-fade-up" style={{ animationDelay: "0.2s" }}>
+            <Card className="p-6 hover:shadow-medium transition-all duration-300 hover:-translate-y-1 cursor-pointer animate-fade-up  border-cyan-50 shadow-lg" style={{ animationDelay: "0.2s" }}>
               <div className="flex items-center gap-4">
                 <div className="w-12 h-12 rounded-full bg-muted flex items-center justify-center">
                   <FileText className="w-6 h-6 text-foreground" />
@@ -106,20 +106,20 @@ const PatientDashboard = () => {
           {/* Main Content - 2 columns */}
           <div className="lg:col-span-2 space-y-6">
             {/* Health Metrics */}
-            <Card className="p-6 animate-fade-up">
+            <Card className="p-6 animate-fade-up  border-cyan-50 shadow-lg">
               <div className="flex items-center justify-between mb-6">
                 <h2 className="text-xl font-semibold flex items-center gap-2">
                   <Activity className="w-5 h-5 text-primary" />
                   Health Metrics
                 </h2>
-                <Button size="sm" variant="outline">
-                  <Plus className="w-4 h-4 mr-2" />
+                <Button size="sm" variant="outline" className=" border-cyan-50 shadow-xs">
+                  <Plus className="w-4 h-4 mr-2 " />
                   Add Reading
                 </Button>
               </div>
               <div className="grid md:grid-cols-2 gap-4">
                 {healthMetrics.map((metric, index) => (
-                  <Card key={index} className="p-4 border-2">
+                  <Card key={index} className="p-4 border-2  border-cyan-50 shadow-lg">
                     <div className="flex items-center justify-between mb-2">
                       <span className="text-sm text-muted-foreground">{metric.label}</span>
                       <span className={`text-xs px-2 py-1 rounded-full bg-${metric.color}/10 text-${metric.color}`}>
@@ -133,14 +133,14 @@ const PatientDashboard = () => {
             </Card>
 
             {/* Recent Symptoms */}
-            <Card className="p-6 animate-fade-up" style={{ animationDelay: "0.1s" }}>
+            <Card className="p-6 animate-fade-up border-cyan-50 shadow-lg" style={{ animationDelay: "0.1s" }}>
               <h2 className="text-xl font-semibold mb-4 flex items-center gap-2">
                 <FileText className="w-5 h-5 text-primary" />
                 Recent Symptom Tracking
               </h2>
               <div className="space-y-3">
                 {recentSymptoms.map((item) => (
-                  <div key={item.id} className="flex items-center justify-between p-4 rounded-lg border border-border hover:bg-muted/50 transition-colors">
+                  <div key={item.id} className="flex items-center justify-between p-4 rounded-lg border-cyan-50 shadow-xs transition-colors">
                     <div>
                       <p className="font-medium">{item.symptom}</p>
                       <p className="text-sm text-muted-foreground">{item.date}</p>
@@ -157,7 +157,7 @@ const PatientDashboard = () => {
                 ))}
               </div>
               <Link to="/symptom-history">
-                <Button variant="outline" className="w-full mt-4">
+                <Button variant="outline" className="w-full mt-4 border-cyan-50 shadow-lg">
                   View Full History
                 </Button>
               </Link>
@@ -167,14 +167,14 @@ const PatientDashboard = () => {
           {/* Sidebar */}
           <div className="space-y-6">
             {/* Upcoming Appointments */}
-            <Card className="p-6 animate-fade-up" style={{ animationDelay: "0.2s" }}>
+            <Card className="p-6 animate-fade-up border-cyan-50 shadow-lg" style={{ animationDelay: "0.2s" }}>
               <h2 className="text-xl font-semibold mb-4 flex items-center gap-2">
                 <Calendar className="w-5 h-5 text-primary" />
                 Appointments
               </h2>
               <div className="space-y-4">
                 {upcomingAppointments.map((appointment) => (
-                  <div key={appointment.id} className="p-4 rounded-lg border border-border">
+                  <div key={appointment.id} className="p-4 rounded-lg border-cyan-50 shadow-lg">
                     <p className="font-semibold">{appointment.doctor}</p>
                     <p className="text-sm text-muted-foreground mb-2">{appointment.specialty}</p>
                     <div className="flex items-center gap-2 text-sm">

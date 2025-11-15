@@ -77,9 +77,9 @@ const Chat = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-background via-muted/20 to-background flex flex-col">
+    <div className="min-h-screen bg-linear-to-br from-background via-muted/20 to-background flex flex-col">
       {/* Header */}
-      <div className="border-b border-border bg-background/80 backdrop-blur-lg">
+      <div className="border-b border-cyan-50 shadow-lg backdrop-blur-lg">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
@@ -105,7 +105,7 @@ const Chat = () => {
 
       {/* Chat Messages */}
       <div className="flex-1 overflow-y-auto">
-        <div className="container mx-auto px-4 py-6 max-w-4xl">
+        <div className="container mx-auto px-4 py-6 max-w-4xl border-cyan-50 shadow-lg">
           <div className="space-y-4">
             {messages.map((message) => (
               <div
@@ -115,7 +115,7 @@ const Chat = () => {
                 } animate-fade-up`}
               >
                 {message.role === "assistant" && (
-                  <div className="w-8 h-8 rounded-full bg-gradient-secondary flex items-center justify-center flex-shrink-0">
+                  <div className="w-8 h-8 rounded-full bg-gradient-secondary flex items-center justify-center shrink-0">
                     <Bot className="w-4 h-4 text-secondary-foreground" />
                   </div>
                 )}
@@ -123,7 +123,7 @@ const Chat = () => {
                   className={`p-4 max-w-[80%] ${
                     message.role === "user"
                       ? "bg-gradient-primary text-primary-foreground"
-                      : "bg-card"
+                      : "bg-card border-cyan-50 shadow-lg"
                   }`}
                 >
                   <p className="whitespace-pre-line">{message.content}</p>
@@ -141,7 +141,7 @@ const Chat = () => {
                   </span>
                 </Card>
                 {message.role === "user" && (
-                  <div className="w-8 h-8 rounded-full bg-muted flex items-center justify-center flex-shrink-0">
+                  <div className="w-8 h-8 rounded-full bg-muted flex items-center justify-center shrink-0">
                     <User className="w-4 h-4" />
                   </div>
                 )}
@@ -152,8 +152,8 @@ const Chat = () => {
                 <div className="w-8 h-8 rounded-full bg-gradient-secondary flex items-center justify-center">
                   <Bot className="w-4 h-4 text-secondary-foreground" />
                 </div>
-                <Card className="p-4">
-                  <div className="flex gap-1">
+                <Card className="p-4 border-cyan-50 shadow-lg">
+                  <div className="flex gap-1 border-cyan-50 shadow-lg">
                     <span className="w-2 h-2 rounded-full bg-muted-foreground animate-bounce"></span>
                     <span className="w-2 h-2 rounded-full bg-muted-foreground animate-bounce" style={{ animationDelay: "0.1s" }}></span>
                     <span className="w-2 h-2 rounded-full bg-muted-foreground animate-bounce" style={{ animationDelay: "0.2s" }}></span>
@@ -167,7 +167,7 @@ const Chat = () => {
       </div>
 
       {/* Quick Actions */}
-      <div className="border-t border-border bg-background/80 backdrop-blur-lg">
+      <div className="border-t border-cyan-50 shadow-lg bg-background/80 backdrop-blur-lg">
         <div className="container mx-auto px-4 py-3">
           <div className="flex gap-2 overflow-x-auto pb-2">
             {commonSymptoms.map((symptom) => (
@@ -186,8 +186,8 @@ const Chat = () => {
       </div>
 
       {/* Input Area */}
-      <div className="border-t border-border bg-background">
-        <div className="container mx-auto px-4 py-4 max-w-4xl">
+      <div className="border-t border-cyan-50 shadow-lg bg-background">
+        <div className="container mx-auto px-4 py-4 max-w-4xl ">
           <form onSubmit={handleSubmit} className="flex gap-2">
             <Input
               value={input}
@@ -199,9 +199,9 @@ const Chat = () => {
               <Send className="w-4 h-4" />
             </Button>
           </form>
-          <div className="flex gap-3 mt-3">
-            <Link to="/medical-report" className="flex-1">
-              <Button variant="outline" size="sm" className="w-full">
+          <div className="flex gap-3 mt-3 ">
+            <Link to="/medical-report" className="flex-1 ">
+              <Button variant="outline" size="sm" className="w-full ">
                 <FileText className="w-4 h-4 mr-2" />
                 View AI Report
               </Button>

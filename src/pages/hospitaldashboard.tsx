@@ -31,7 +31,7 @@ const HospitalDashboard = () => {
   return (
     <div className="min-h-screen  from-background via-muted/20 to-background">
       {/* Header */}
-      <div className="border-b border-border bg-background/80 backdrop-blur-lg">
+      <div className="border-b  border-cyan-50 shadow-lg backdrop-blur-lg ">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
@@ -62,7 +62,7 @@ const HospitalDashboard = () => {
           {stats.map((stat, index) => (
             <Card 
               key={index} 
-              className="p-6 hover:shadow-medium transition-all duration-300 hover:-translate-y-1 animate-fade-up"
+              className="p-6 hover:shadow-medium transition-all duration-300 hover:-translate-y-1 animate-fade-up border border-cyan-50 shadow-lg "
               style={{ animationDelay: `${index * 50}ms` }}
             >
               <div className="flex items-start justify-between mb-2">
@@ -79,19 +79,19 @@ const HospitalDashboard = () => {
           {/* Main Content */}
           <div className="lg:col-span-2 space-y-6">
             {/* Today's Appointments */}
-            <Card className="p-6 animate-fade-up">
+            <Card className="p-6 animate-fade-up border border-cyan-50 shadow-xl  rounded-b-xl">
               <div className="flex items-center justify-between mb-6">
                 <h2 className="text-xl font-semibold flex items-center gap-2">
                   <Calendar className="w-5 h-5 text-primary" />
                   Today's Appointments
                 </h2>
-                <Button size="sm" variant="outline">View All</Button>
+                <Button size="sm" variant="outline" className="border border-cyan-50 shadow-xs rounded-xl p-6">View All</Button>
               </div>
               <div className="space-y-3">
                 {todayAppointments.map((appointment) => (
                   <div 
                     key={appointment.id} 
-                    className="flex items-center justify-between p-4 rounded-lg border border-border hover:bg-muted/50 transition-colors"
+                    className="flex items-center justify-between  rounded-lg p-6 animate-fade-up border border-gray-200  rounded-b-xl hover:bg-muted/50 transition-colors"
                   >
                     <div className="flex items-center gap-4">
                       <div className="w-10 h-10 rounded-full bg-muted flex items-center justify-center">
@@ -123,7 +123,7 @@ const HospitalDashboard = () => {
             </Card>
 
             {/* Recent Patients with AI Reports */}
-            <Card className="p-6 animate-fade-up" style={{ animationDelay: "0.1s" }}>
+            <Card className="p-6 animate-fade-up border border-cyan-50 shadow-lg" style={{ animationDelay: "0.1s" }}>
               <div className="flex items-center justify-between mb-6">
                 <h2 className="text-xl font-semibold flex items-center gap-2">
                   <FileText className="w-5 h-5 text-primary" />
@@ -135,7 +135,7 @@ const HospitalDashboard = () => {
                 {recentPatients.map((patient) => (
                   <div 
                     key={patient.id} 
-                    className="flex items-center justify-between p-4 rounded-lg border border-border hover:bg-muted/50 transition-colors"
+                    className="flex items-center justify-between p-4 rounded-lg border border-cyan-50 shadow-lg transition-colors"
                   >
                     <div className="flex items-center gap-4">
                       <div className="w-12 h-12 rounded-full bg-gradient-secondary flex items-center justify-center text-secondary-foreground font-semibold">
@@ -170,22 +170,22 @@ const HospitalDashboard = () => {
           {/* Sidebar */}
           <div className="space-y-6">
             {/* Quick Actions */}
-            <Card className="p-6 animate-fade-up" style={{ animationDelay: "0.2s" }}>
+            <Card className="p-6 animate-fade-up border-cyan-50 shadow-lg" style={{ animationDelay: "0.2s" }}>
               <h2 className="text-lg font-semibold mb-4">Quick Actions</h2>
-              <div className="space-y-2">
-                <Button className="w-full justify-start bg-gradient-primary hover:opacity-90">
+              <div className="space-y-2 ">
+                <Button className="w-full justify-start bg-gradient-primary hover:opacity-90 border-cyan-50 shadow-xs">
                   <Users className="w-4 h-4 mr-2" />
                   Add New Patient
                 </Button>
-                <Button variant="outline" className="w-full justify-start">
+                <Button variant="outline" className="w-full justify-start hover:opacity-90 hover:bg-gradient-primary border-cyan-50 shadow-xs">
                   <Calendar className="w-4 h-4 mr-2" />
                   Schedule Appointment
                 </Button>
-                <Button variant="outline" className="w-full justify-start">
+                <Button variant="outline" className="w-full justify-start border-cyan-50 shadow-xs">
                   <FileText className="w-4 h-4 mr-2" />
                   Generate Report
                 </Button>
-                <Button variant="outline" className="w-full justify-start">
+                <Button variant="outline" className="w-full justify-start border-cyan-50 shadow-xs">
                   <Brain className="w-4 h-4 mr-2" />
                   AI Analysis
                 </Button>
@@ -193,7 +193,7 @@ const HospitalDashboard = () => {
             </Card>
 
             {/* Critical Alerts */}
-            <Card className="p-6 border-destructive/50 bg-destructive/5 animate-fade-up" style={{ animationDelay: "0.3s" }}>
+            <Card className="p-6 border-destructive/50 bg-destructive/5 animate-fade-up border-red-400 bg-red-100 shadow-xs" style={{ animationDelay: "0.3s" }}>
               <h3 className="font-semibold mb-3 flex items-center gap-2 text-destructive">
                 <AlertCircle className="w-5 h-5" />
                 Critical Alerts
