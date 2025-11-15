@@ -10,7 +10,8 @@ import PatientDashboard from "./pages/patientdashboard";
 import Chat from "./pages/Chat";
 import React from "react";
 import MedicalReport from "./pages/MedicalReport";
-
+import HospitalSignup from "./pages/hospitalSignup";
+import HospitalLogin from "./pages/hospitalLogin";
 
 const queryClient = new QueryClient();
 
@@ -28,6 +29,9 @@ const App = () => (
              <Route path="/patientdashboard" element={<PatientDashboard />} />
               <Route path="/chat" element={<Chat />} />
               <Route path="/medicalreport" element={<MedicalReport />} /> 
+              <Route path="/hospitalsignup" element={<HospitalSignup />} />
+               <Route path="/hospitallogin" element={<HospitalLogin />} />
+
         </Routes>
       </BrowserRouter>
     </TooltipProvider>

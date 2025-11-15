@@ -47,7 +47,7 @@ const Index = () => {
             <span className="text-2xl font-bold text-gradient-primary bg-clip-text ">Lifelynx</span>
           </div>
           <div className="flex items-center gap-4">
-            <Link to="/hospitaldashboard">
+            <Link to="/hospitalSignup">
               <Button variant="ghost">Hospital Portal</Button>
             </Link>
             <Link to="/login">

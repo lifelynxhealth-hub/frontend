@@ -1,16 +1,14 @@
 // import { useState } from "react";
 // import { Button } from "@/components/ui/button";
-// import { Input } from "@/components/ui/input";
 // import { Label } from "@/components/ui/label";
 // import { Card } from "@/components/ui/card";
-// // import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-// // import { Textarea } from "@/components/ui/textarea";
-// // import { Calendar } from "@/components/ui/calendar";
+// import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+// import { Textarea } from "@/components/ui/textarea";
+// import { Calendar } from "@/components/ui/calendar";
 // import { Calendar as CalendarIcon, Clock, MapPin, User, ArrowLeft } from "lucide-react";
 // import { Link, useNavigate } from "react-router-dom";
 // import { toast } from "sonner";
 // import React from "react";
-
 
 // const BookAppointment = () => {
 //   const navigate = useNavigate();
